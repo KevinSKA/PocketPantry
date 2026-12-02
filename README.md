@@ -2,7 +2,7 @@
 
 Record the food you have at home and see what expires soon, so you use it in time.
 
-**Author:** _TODO: name_ · **Student ID:** 202400169
+**Author:** Kevin Skayem · **Student ID:** 202400169
 
 ## Rules
 
