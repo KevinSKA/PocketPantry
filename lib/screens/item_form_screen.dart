@@ -93,15 +93,15 @@ class _ItemFormScreenState extends State<ItemFormScreen> {
   Future<void> _pickExpiryDate(FormFieldState<DateTime> field) async {
     final today = dateOnly(DateTime.now());
     final current = _expiryDate;
-    // Past dates cannot be picked, except the old date of an item that has
-    // already expired (only possible when editing).
-    final firstDate = (current != null && current.isBefore(today))
-        ? current
-        : today;
+    // Past dates are blocked when adding, but allowed when editing.
+    final firstDate = widget.isEditing ? DateTime(2000) : today;
+    final initialDate = (current == null || current.isBefore(firstDate))
+        ? firstDate
+        : current;
 
     final picked = await showDatePicker(
       context: context,
-      initialDate: current ?? today,
+      initialDate: initialDate,
       firstDate: firstDate,
       lastDate: DateTime(today.year + 10),
     );

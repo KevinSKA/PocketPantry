@@ -18,7 +18,7 @@ The rules live in [`lib/config/app_rules.dart`](lib/config/app_rules.dart).
 
 - **Status rule:** `daysLeft` = expiry date − today in calendar days. `< 0` → **Expired** (red), `0–6` → **Soon** (orange), `> 6` → **OK** (green).
 - **List screen:** name, status label, days text ("in 3 days", "today", "2 days ago") and price. The list is sorted by expiry date, and the title shows the count, e.g. `PocketPantry (6)`. When the list is empty it shows "Your pantry is empty".
-- **Add / Edit form:** name is required, 40 characters max. The expiry date comes from a date picker and can't be in the past when adding. Price must be a number ≥ 0. Each invalid field shows its own error, and nothing is saved until the form is valid.
+- **Add / Edit form:** name is required, 40 characters max. The expiry date comes from a date picker and can't be in the past when adding (editing may set a past date). Price must be a number ≥ 0. Each invalid field shows its own error, and nothing is saved until the form is valid.
 - **Barcode lookup:** an optional barcode field with a **Look up** button calls Open Food Facts and fills in the name. While the request runs, the button is disabled and shows a spinner. Errors are "Product not found" or "No connection, try again". Test barcode: `3017624010701`.
 - **Detail screen:** shows all fields, with **Edit** and **Delete** buttons. Delete opens a "Delete <name>?" confirmation dialog.
 - **Persistence:** items are stored on the device with `shared_preferences` as JSON.
