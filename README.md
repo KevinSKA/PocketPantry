@@ -81,11 +81,13 @@ flutter test
 
 ## Screenshots
 
-_TODO: add one screenshot per screen in `docs/screenshots/`._
-
-| List | Add / Edit | Detail |
+| List (sorted, three statuses) | Empty list | Add (validation errors) |
 | --- | --- | --- |
-| | | |
+| <img src="docs/screenshots/list.png" width="250"> | <img src="docs/screenshots/empty-list.png" width="250"> | <img src="docs/screenshots/add-validation.png" width="250"> |
+
+| Edit | Detail | Delete dialog |
+| --- | --- | --- |
+| <img src="docs/screenshots/edit.png" width="250"> | <img src="docs/screenshots/detail.png" width="250"> | <img src="docs/screenshots/delete-dialog.png" width="250"> |
 
 ## What I would improve
 
