@@ -91,4 +91,5 @@ flutter test
 
 ## What I would improve
 
-_TODO_
+- **Scan the barcode with the camera.** Right now the barcode is typed in by hand. A camera scanner (for example the `mobile_scanner` package) would read it and run the lookup straight away, which is faster and avoids typing mistakes.
+- **Add items automatically from purchases.** Connecting the app to payment methods or digital receipts (or reading a photo of a paper receipt) would fill in each bought item's name and price automatically, so the user only has to set the expiry date.
